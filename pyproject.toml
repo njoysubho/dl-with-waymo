@@ -1,0 +1,17 @@
+[project]
+name = "dl-with-waymo"
+version = "0.1.0"
+description = "Waymo Open Dataset PyTorch utilities"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "tensorflow",
+    "waymo-open-dataset",
+    "numpy",
+    "tqdm",
+    "typing-extensions",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
